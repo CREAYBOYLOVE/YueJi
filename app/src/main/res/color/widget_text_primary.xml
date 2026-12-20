@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 小部件主文字：浅色模式深色字；深色模式由 color-night 同名资源覆盖。 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#FF10254C" />
+</selector>

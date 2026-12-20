@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MoonTrace</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">OK</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_record_period">Record period</string>
+    <string name="action_view_all">View all</string>
+    <string name="action_select_date">Select date</string>
+    <string name="cd_close">Close</string>
+    <string name="label_today">Today</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_calendar">Calendar</string>
+
+    <!-- Cycle phases -->
+    <string name="phase_menstrual">Menstrual</string>
+    <string name="phase_follicular">Follicular</string>
+    <string name="phase_ovulation">Ovulation</string>
+    <string name="phase_luteal">Luteal</string>
+
+    <!-- Confidence -->
+    <string name="confidence_high">Confidence: high</string>
+    <string name="confidence_medium">Confidence: medium</string>
+    <string name="confidence_low">Confidence: low</string>
+    <string name="confidence_insufficient">Not enough data</string>
+
+    <!-- Dates -->
+    <string name="date_month_day">%1$d/%2$d</string>
+    <string name="date_full">%1$d-%2$d-%3$d</string>
+
+    <!-- Common record rows -->
+    <string name="record_range">%1$s to %2$s</string>
+    <string name="record_duration">%1$d days in total</string>
+
+    <!-- Home -->
+    <string name="home_prediction_title">Next period predicted</string>
+    <string name="home_prediction_days_until">%1$d days to go</string>
+    <string name="home_prediction_days_passed">%1$d days past the predicted date</string>
+    <string name="home_prediction_today">It is today</string>
+    <string name="home_cycle_day">Cycle day %1$d</string>
+    <string name="home_insufficient_title">Not enough records to predict yet</string>
+    <string name="home_insufficient_progress">%1$d complete cycles recorded; at least %2$d needed.</string>
+    <string name="home_insufficient_hint">A cycle runs from one period start to the next. Future starts are excluded.</string>
+    <string name="home_notes_title">About this estimate</string>
+    <string name="home_disclaimer">Estimate only. Not for contraception or medical diagnosis.</string>
+    <string name="home_recent_title">Recent records</string>
+    <string name="home_recent_empty">No period records yet.</string>
+    <string name="home_records_total">%1$d records in total</string>
+    <string name="home_failed">Could not read data. Please try again later.</string>
+    <string name="home_failed_title">Data temporarily unavailable</string>
+
+    <!-- Prediction notes (Chinese mapping of PredictionNote) -->
+    <string name="note_need_more_records">Not enough records yet, so no specific date is shown.</string>
+    <string name="note_irregular_cycle">Your cycles vary quite a bit, so the prediction confidence has been lowered.</string>
+    <string name="note_prediction_date_passed">The predicted date has passed; this period may not have been recorded yet.</string>
+    <string name="note_default_period_length_used">No period length is available yet, so a default number of days was used.</string>
+    <string name="note_estimate_only">This result is based on the average of your recorded cycles and is not a medical judgment.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_month_title">%1$d / %2$d</string>
+    <string name="calendar_prev_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="calendar_weekday_mon">Mon</string>
+    <string name="calendar_weekday_tue">Tue</string>
+    <string name="calendar_weekday_wed">Wed</string>
+    <string name="calendar_weekday_thu">Thu</string>
+    <string name="calendar_weekday_fri">Fri</string>
+    <string name="calendar_weekday_sat">Sat</string>
+    <string name="calendar_weekday_sun">Sun</string>
+    <string name="calendar_legend_title">Legend</string>
+    <string name="calendar_legend_recorded">Recorded period (filled circle)</string>
+    <string name="calendar_legend_predicted">Predicted period (hollow circle)</string>
+    <string name="calendar_legend_fertile">Fertile window (small dot below)</string>
+    <string name="calendar_legend_ovulation">Predicted ovulation day (bold outline)</string>
+    <string name="calendar_legend_today">Today (rounded box + underline)</string>
+    <string name="calendar_select_hint">Tap a date to see its details.</string>
+    <string name="calendar_day_info_title">Details for this day</string>
+    <string name="calendar_day_recorded">Period recorded</string>
+    <string name="calendar_day_predicted">Predicted period</string>
+    <string name="calendar_day_fertile">Fertile window</string>
+    <string name="calendar_day_ovulation">Predicted ovulation day</string>
+    <string name="calendar_day_no_mark">No period-related marks on this day.</string>
+    <string name="calendar_record_from_day">Use as the start date</string>
+    <string name="calendar_failed">Could not read calendar data. Please try again later.</string>
+    <string name="cd_today_cell">Today, day %1$d</string>
+
+    <!-- Records screen -->
+    <string name="records_title">Record period</string>
+    <string name="record_form_title_new">New period</string>
+    <string name="record_form_title_edit">Edit period</string>
+    <string name="record_form_hint">Select the start and end dates of this period.</string>
+    <string name="record_start_date">Start date</string>
+    <string name="record_end_date">End date</string>
+    <string name="record_not_selected">Not selected</string>
+    <string name="record_duration_label">%1$d days</string>
+    <string name="record_error_date_required">Please select both a start date and an end date.</string>
+    <string name="record_error_end_before_start">The end date cannot be earlier than the start date. Please check the order of the two dates.</string>
+    <string name="record_error_period_too_short">The period is shorter than the allowed minimum. Please check the dates.</string>
+    <string name="record_error_period_too_long">The period is longer than the allowed maximum, which is likely a recording error. Please check the dates.</string>
+    <string name="record_error_future_date">Future dates cannot be recorded. Please choose today or an earlier date.</string>
+    <string name="record_error_overlaps_existing">This range overlaps an existing record. Adjust the dates or delete the overlapping record first.</string>
+    <string name="record_error_missing_record">This record no longer exists or has been deleted. Cancel editing and record it again.</string>
+    <string name="record_error_save_failed">Save failed. Please try again.</string>
+    <string name="record_is_saving">Saving…</string>
+    <string name="record_list_title">All records</string>
+    <string name="record_list_empty">No records yet.</string>
+    <string name="record_delete_title">Delete this record?</string>
+    <string name="record_delete_message">The record for %1$s will be deleted. This cannot be undone.</string>
+    <string name="record_failed">Could not read data. Please try again later.</string>
+
+    <!-- Local storage state -->
+    <string name="storage_loading_title">Preparing local data</string>
+    <string name="storage_loading_body">Encrypted storage is being initialized on first launch. Please wait.</string>
+    <string name="storage_unavailable_title">Data temporarily unavailable</string>
+    <string name="storage_unavailable_body">The local encryption key is unavailable, so the data cannot be decrypted. This app will not erase your data automatically.</string>
+    <string name="storage_hint_keystore">The system keystore may no longer be valid (for example, after switching devices or a change in system security policy). Make sure your lock screen password, fingerprint, or pattern still works, then reopen the app.</string>
+    <string name="storage_hint_unwrap">The database file still exists, but the current key cannot unlock it; reopening the app will not help. Do not uninstall the app, or the data may be permanently removed by the system.</string>
+    <string name="storage_hint_open">The database file may be corrupted. Do not uninstall the app, or the file may be cleared by the system. If the problem persists, contact support.</string>
+    <string name="storage_failure_keystore">The system keystore is unavailable and may have been revoked.</string>
+    <string name="storage_failure_unwrap">The existing database cannot be unlocked with the current key.</string>
+    <string name="storage_failure_open">The database file cannot be opened and may be corrupted.</string>
+
+    <!-- ==================== Phase 2 additions ==================== -->
+
+    <!-- Bottom navigation (new third tab) -->
+    <string name="tab_trends">Trends</string>
+
+    <!-- Common actions -->
+    <string name="action_retry">Retry</string>
+    <string name="action_record_today">Log today</string>
+    <string name="action_record_this_day">Log this day</string>
+    <string name="action_edit_today_log">Edit the log for today</string>
+    <string name="action_edit_this_day_log">Edit the log for this day</string>
+    <string name="action_open_care_tips">View care tips</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Daily log: title and four fields -->
+    <string name="dailylog_title">Daily log</string>
+    <string name="dailylog_change_date_cd">Change date</string>
+    <string name="dailylog_option_unset">Not logged</string>
+    <string name="dailylog_section_flow">Flow</string>
+    <string name="dailylog_section_pain">Pain</string>
+    <string name="dailylog_section_mood">Mood</string>
+    <string name="dailylog_section_sleep">Sleep duration</string>
+    <string name="dailylog_section_note">Notes</string>
+    <string name="dailylog_flow_spotting">Spotting</string>
+    <string name="dailylog_flow_light">Light</string>
+    <string name="dailylog_flow_medium">Medium</string>
+    <string name="dailylog_flow_heavy">Heavy</string>
+    <string name="dailylog_pain_none">None</string>
+    <string name="dailylog_pain_mild">Mild</string>
+    <string name="dailylog_pain_moderate">Moderate</string>
+    <string name="dailylog_pain_severe">Severe</string>
+    <string name="dailylog_mood_calm">Calm</string>
+    <string name="dailylog_mood_happy">Happy</string>
+    <string name="dailylog_mood_irritable">Irritable</string>
+    <string name="dailylog_mood_anxious">Anxious</string>
+    <string name="dailylog_mood_low">Low</string>
+
+    <!-- Daily log: sleep -->
+    <string name="dailylog_sleep_hours">hours</string>
+    <string name="dailylog_sleep_minutes">minutes</string>
+    <string name="dailylog_sleep_hint">Enter 0 to 24 hours; leaving both fields empty means not logged.</string>
+    <string name="dailylog_sleep_value_both">%1$d h %2$d min</string>
+    <string name="dailylog_sleep_value_hours">%1$d hours</string>
+    <string name="dailylog_sleep_value_minutes">%1$d minutes</string>
+
+    <!-- Daily log: notes -->
+    <string name="dailylog_note_hint">Optional. Write a few words about how you feel.</string>
+    <string name="dailylog_note_counter">%1$d/%2$d</string>
+    <string name="dailylog_note_over_limit">The note exceeds the character limit and cannot be saved.</string>
+
+    <!-- Daily log: status, actions, delete confirmation -->
+    <string name="dailylog_new_hint">No log for this day yet. Fill in the fields and tap Save.</string>
+    <string name="dailylog_saved_hint">The log for this day is saved on this device.</string>
+    <string name="dailylog_saved_message">Log for this day saved</string>
+    <string name="dailylog_is_saving">Saving…</string>
+    <string name="dailylog_is_deleting">Deleting…</string>
+    <string name="dailylog_delete_title">Delete the log for this day?</string>
+    <string name="dailylog_delete_message">The daily log for %1$s will be deleted. This cannot be undone.</string>
+
+    <!-- Daily log: validation and failures (each error is its own sentence) -->
+    <string name="dailylog_error_load_failed">Could not load the log for this day. Please try again.</string>
+    <string name="dailylog_error_future_date">This day has not arrived yet. Future dates cannot be logged.</string>
+    <string name="dailylog_error_note_too_long">The note is too long. Please remove the extra characters.</string>
+    <string name="dailylog_error_sleep_out_of_range">Sleep duration must be between 0 and 24 hours. Please check the numbers.</string>
+    <string name="dailylog_error_empty_entry">All four fields are empty. Please fill in at least one.</string>
+    <string name="dailylog_error_save_failed">Save failed. Please try again.</string>
+    <string name="dailylog_error_delete_failed">Delete failed. Please try again.</string>
+
+    <!-- Daily log: summary rows (shared by Home / Calendar) -->
+    <string name="dailylog_summary_flow">Flow: %1$s</string>
+    <string name="dailylog_summary_pain">Pain: %1$s</string>
+    <string name="dailylog_summary_mood">Mood: %1$s</string>
+    <string name="dailylog_summary_sleep">Sleep: %1$s</string>
+    <string name="dailylog_summary_note">Note: %1$s</string>
+
+    <!-- Home (incremental additions) -->
+    <string name="home_today_title">Today</string>
+    <string name="home_today_empty">No log for today yet.</string>
+    <string name="home_today_empty_hint">Record flow, mood, or sleep to see changes in Trends later.</string>
+    <string name="home_care_tips_title">Care tips for this phase</string>
+    <string name="home_care_tips_desc">Daily reminders organized by your current cycle phase, for reference only.</string>
+    <string name="home_care_tips_no_phase">Not enough records to determine the current phase yet.</string>
+
+    <!-- Calendar (incremental additions) -->
+    <string name="calendar_day_log_title">Daily log</string>
+    <string name="calendar_day_log_empty">No log for this day yet.</string>
+
+    <!-- Trends -->
+    <string name="trends_title">Trends</string>
+    <string name="trends_range_label">Date range</string>
+    <string name="trends_range_7">Last 7 days</string>
+    <string name="trends_range_30">Last 30 days</string>
+    <string name="trends_range_span">%1$s to %2$s</string>
+    <string name="trends_logged_days">%1$d / %2$d days logged</string>
+    <string name="trends_logged_days_hint">The more days you log, the closer the distribution gets to your real situation.</string>
+    <string name="trends_section_flow">Flow distribution</string>
+    <string name="trends_section_pain">Pain distribution</string>
+    <string name="trends_section_mood">Mood distribution</string>
+    <string name="trends_section_sleep">Average sleep</string>
+    <string name="trends_count_days">%1$d days</string>
+    <string name="trends_group_none">Nothing was logged for this item during this period.</string>
+    <string name="trends_sleep_none">No sleep data yet</string>
+    <string name="trends_sleep_samples">Based on %1$d days of sleep logs</string>
+    <string name="trends_empty_title">No logs for this period yet</string>
+    <string name="trends_empty_body">Log a few days first, and the flow, pain, mood, and sleep distributions will appear here.</string>
+    <string name="trends_empty_action">Log today</string>
+    <string name="trends_failed">Could not read trends data. Please try again later.</string>
+    <string name="trends_disclaimer">The above is only a summary of what you logged and is not a medical judgment.</string>
+
+    <!-- Care tips -->
+    <string name="caretips_title">Care tips</string>
+    <string name="caretips_phase_title">Current phase</string>
+    <string name="caretips_version">Content version: %1$s</string>
+    <string name="caretips_version_unknown">Unknown</string>
+    <string name="caretips_section_empty">No items to show for this phase yet.</string>
+    <string name="caretips_disclaimer_title">Disclaimer</string>
+    <string name="caretips_loading">Loading care tips</string>
+    <string name="caretips_no_phase">Not enough records to determine the current phase. The following is general guidance for all phases.</string>
+    <string name="caretips_fallback_title">Showing built-in general tips</string>
+    <string name="caretips_fallback_asset_missing">The built-in care tips content was not packaged with the app.</string>
+    <string name="caretips_fallback_malformed_json">The built-in care tips content is malformed and cannot be parsed.</string>
+    <string name="caretips_fallback_empty_content">The built-in care tips content is empty.</string>
+    <string name="caretips_builtin_1">Pay attention to changes in your sleep and mood during this time; the log itself is more useful than any conclusion.</string>
+    <string name="caretips_builtin_2">If you experience significant discomfort, consult a qualified doctor. This app does not provide any diagnosis.</string>
+    <string name="caretips_builtin_3">The content here is only daily guidance and cannot replace medical advice.</string>
+
+    <!-- ==================== Phase 3 additions: period reminders ==================== -->
+
+    <!-- Notifications (the data layer's channel and notification content reference these ids; copy is supplied by the UI) -->
+    <string name="notif_channel_name">Period reminder</string>
+    <string name="notif_channel_desc">Reminds you before your predicted period starts. You can turn it off in the app at any time.</string>
+    <string name="notif_title">Period reminder</string>
+    <!-- %1$s = "M/d" (cycle start date). The body states only the predicted date, no flow/mood details. -->
+    <string name="notif_body">Predicted to start on %1$s. Open to view.</string>
+
+    <!-- Reminder settings: title and Home entry -->
+    <string name="reminder_settings_title">Period reminder</string>
+    <string name="reminder_home_card_title">Reminder</string>
+    <string name="reminder_home_desc">Reminds you when your predicted period is about to start, at the time you set.</string>
+    <string name="reminder_home_action">Set reminder</string>
+
+    <!-- Reminder settings: switch -->
+    <string name="reminder_switch_label">Period reminder</string>
+    <string name="reminder_switch_desc">When on, reminds you before your predicted period starts.</string>
+
+    <!-- Reminder settings: days in advance -->
+    <string name="reminder_advance_title">Days in advance</string>
+    <string name="reminder_advance_value_today">Remind on the day</string>
+    <string name="reminder_advance_value">%1$d days before</string>
+    <string name="reminder_advance_chip_today">On the day</string>
+    <string name="reminder_advance_chip">%1$d days</string>
+    <string name="reminder_advance_hint">Choose from %1$d to %2$d days; 0 means a reminder on the day itself.</string>
+
+    <!-- Reminder settings: reminder time -->
+    <string name="reminder_time_title">Reminder time</string>
+    <string name="reminder_time_value">%1$02d:%2$02d</string>
+    <string name="reminder_time_change">Change time</string>
+    <string name="reminder_time_dialog_title">Select reminder time</string>
+    <string name="reminder_datetime">%1$s %2$s</string>
+
+    <!-- Reminder settings: current status (seven states, each its own sentence) -->
+    <string name="reminder_status_title">Current status</string>
+    <string name="reminder_status_scheduled">On</string>
+    <string name="reminder_status_next">Next reminder: %1$s</string>
+    <string name="reminder_status_period_start">Predicted period: %1$s</string>
+    <!-- Alarms are inexact (15-minute window); no promise of minute-precise delivery. -->
+    <string name="reminder_status_scheduled_hint">The system may deliver it within roughly ten to twenty minutes before or after this time.</string>
+    <string name="reminder_status_unconfigured">Reminder not set yet</string>
+    <string name="reminder_status_unconfigured_desc">Turn on the switch above and save to enable reminders.</string>
+    <string name="reminder_status_disabled">Off</string>
+    <string name="reminder_status_disabled_desc">Turn on and save to be reminded before your predicted period starts.</string>
+    <string name="reminder_status_prediction_unavailable">Not enough prediction data to remind</string>
+    <string name="reminder_status_prediction_unavailable_desc">Reminders begin after at least %1$d complete cycles are recorded.</string>
+    <string name="reminder_status_already_passed">Reminder time for this cycle has passed</string>
+    <string name="reminder_status_already_passed_desc">It will be rescheduled automatically after the next prediction update.</string>
+    <string name="reminder_status_permission_missing">Notification permission not granted</string>
+    <string name="reminder_status_permission_missing_desc">The system currently does not allow this app to send notifications, so reminders cannot be shown. You can enable notification permission in system settings.</string>
+    <string name="reminder_status_failed">Reminder scheduling failed</string>
+    <string name="reminder_failure_alarm_rejected">The system rejected the timing request for this reminder.</string>
+    <string name="reminder_failure_schedule_exception">An error occurred while scheduling the reminder; system background restrictions may have blocked it.</string>
+    <string name="reminder_failure_notification_post_failed">The reminder was triggered but the notification could not be displayed.</string>
+
+    <!-- Reminder settings: actions and hints -->
+    <string name="reminder_action_enable_permission">Enable</string>
+    <string name="reminder_action_open_settings">Open system settings</string>
+    <string name="reminder_action_open_settings_short">System settings</string>
+    <string name="reminder_is_saving">Saving…</string>
+    <string name="reminder_is_rescheduling">Rescheduling…</string>
+    <string name="reminder_unsaved_changes">You have unsaved changes.</string>
+    <string name="reminder_saved_message">Reminder settings saved</string>
+    <string name="reminder_save_failed">Save failed. Please try again.</string>
+    <string name="reminder_error_advance_days">The number of days in advance is out of range. Please choose again.</string>
+    <string name="reminder_error_time">The reminder time is invalid. Please choose again.</string>
+    <string name="reminder_load_failed">Could not load reminder settings. Please try again.</string>
+    <string name="reminder_load_failed_title">Reminder settings temporarily unavailable</string>
+    <string name="reminder_hint_settings_unavailable">The system did not provide a notification settings page. Please enable notifications manually in system settings.</string>
+
+    <!-- Home reminder entry: one-line status summary -->
+    <string name="reminder_summary_scheduled">On · %1$s</string>
+    <string name="reminder_summary_unconfigured">Not set</string>
+    <string name="reminder_summary_disabled">Off</string>
+    <string name="reminder_summary_permission_missing">Notification permission not granted</string>
+    <string name="reminder_summary_prediction_unavailable">Not enough prediction data</string>
+    <string name="reminder_summary_already_passed">Expired this cycle, awaiting reschedule</string>
+    <string name="reminder_summary_failed">Reminder scheduling failed</string>
+
+    <!-- ==================== Phase 4 additions: local backup / import / redacted sharing ==================== -->
+
+    <!-- Home entry + Hub segmented control -->
+    <string name="home_backup_card_title">Local backup and sharing</string>
+    <string name="home_backup_desc">On this device only, no network. Export an encrypted backup file, import a backup, or create an editable share summary.</string>
+    <string name="home_backup_action">Open backup and sharing</string>
+    <string name="backup_hub_title">Local backup and sharing</string>
+    <string name="backup_tab_export">Export</string>
+    <string name="backup_tab_import">Import</string>
+    <string name="backup_tab_share">Share summary</string>
+
+    <!-- Export -->
+    <string name="backup_export_title">Export backup</string>
+    <string name="backup_export_desc">Export your local data to a single encrypted file saved on this device. Nothing is uploaded.</string>
+    <string name="backup_password_label">Set password</string>
+    <string name="backup_password_confirm_label">Confirm password</string>
+    <string name="backup_password_hint">Remember the password. Without it, the file cannot be used to import.</string>
+    <string name="backup_action_export">Export backup</string>
+    <string name="backup_is_exporting">Exporting…</string>
+    <string name="backup_export_success_title">Backup created</string>
+    <string name="backup_export_file_name">File name: %1$s</string>
+    <string name="backup_export_file_size">Size: %1$s</string>
+    <string name="backup_export_file_time">Created: %1$s</string>
+    <string name="backup_export_size_bytes">%1$d bytes</string>
+    <string name="backup_export_size_kb">%1$d KB</string>
+    <string name="backup_export_size_mb">%1$d MB</string>
+    <string name="backup_action_share_file">Share backup file</string>
+    <string name="backup_share_chooser_title">Share backup file</string>
+    <string name="backup_share_file_note">Share only the file itself. Send the password to the recipient through a separate, secure channel.</string>
+    <string name="backup_password_mismatch">The two passwords do not match.</string>
+    <string name="backup_export_failed_title">Export failed</string>
+
+    <!-- BackupError: nine errors, each its own sentence -->
+    <string name="backup_error_empty_password">The password cannot be empty. Please enter a password.</string>
+    <string name="backup_error_password_too_short">The password is too short. Please make it longer and try again.</string>
+    <string name="backup_error_file_too_large">The file is too large and exceeds the allowed size.</string>
+    <string name="backup_error_invalid_format">The file format is invalid; it is not a backup created by this app.</string>
+    <string name="backup_error_unsupported_version">This backup file version is not supported. Please update the app and try again.</string>
+    <string name="backup_error_wrong_password">The password is wrong or the file is corrupted.</string>
+    <string name="backup_error_corrupted_file">The backup file is corrupted and cannot be read.</string>
+    <string name="backup_error_io_error">Could not read or write the file. Check available storage and try again.</string>
+    <string name="backup_error_cancelled">Operation cancelled.</string>
+
+    <!-- Import -->
+    <string name="import_title">Import backup</string>
+    <string name="import_desc">Choose a backup file on this device, review its contents, then decide to merge or replace.</string>
+    <string name="import_action_pick">Choose backup file</string>
+    <string name="import_is_copying">Reading file…</string>
+    <string name="import_is_inspecting">Inspecting backup…</string>
+    <string name="import_meta_title">Backup contents</string>
+    <string name="import_meta_schema">Data version: %1$d</string>
+    <string name="import_meta_exported_at">Exported: %1$s</string>
+    <string name="import_meta_cycles">Period records: %1$d</string>
+    <string name="import_meta_daily">Daily logs: %1$d</string>
+    <string name="import_meta_reminders">Reminder settings: %1$d</string>
+    <string name="import_inspect_failed_title">Could not read this backup file</string>
+    <string name="import_file_name">File: %1$s</string>
+    <string name="import_file_size">Size: %1$s</string>
+    <string name="import_strategy_title">Import mode</string>
+    <string name="import_strategy_required">Please choose an import mode before starting.</string>
+    <string name="import_strategy_merge">Merge (keep existing data and add only new content)</string>
+    <string name="import_strategy_replace">Replace (delete all existing records first)</string>
+    <string name="import_replace_warning_title">Replace will delete all data on this device</string>
+    <string name="import_replace_warning_body">All period records, daily logs, and reminder settings on this device will be deleted. This cannot be undone.</string>
+    <string name="import_replace_confirm">Confirm replace</string>
+    <string name="import_password_label">Backup password</string>
+    <string name="import_action_start">Start import</string>
+    <string name="import_is_importing">Importing…</string>
+    <string name="import_action_cancel">Cancel</string>
+    <string name="import_success_title">Import complete</string>
+    <string name="import_stats_cycles">%1$d period records added</string>
+    <string name="import_stats_daily">%1$d daily logs added</string>
+    <string name="import_stats_reminders">%1$d reminder settings added</string>
+    <string name="import_stats_skipped">%1$d duplicates skipped</string>
+    <string name="import_stats_replaced">Imported in Replace mode; previous data has been cleared.</string>
+    <string name="import_cancelled">Cancelled. No data was changed.</string>
+    <string name="import_failed_title">Import failed</string>
+    <string name="import_failed_body">Import was not successful and local data was not changed. Check the cause and try again.</string>
+    <string name="import_action_pick_again">Choose another file</string>
+
+    <!-- Share summary -->
+    <string name="share_title">Share summary</string>
+    <string name="share_desc">Generate a summary from your real records; you can edit it before sending. Notes, pain, mood, and sleep are excluded by default.</string>
+    <string name="share_range_title">Date range</string>
+    <string name="share_range_all">All records</string>
+    <string name="share_options_title">Include (none included by default)</string>
+    <string name="share_option_note">Include notes</string>
+    <string name="share_option_pain">Include pain</string>
+    <string name="share_option_mood">Include mood</string>
+    <string name="share_option_sleep">Include sleep</string>
+    <string name="share_preview_label">Editable before sending</string>
+    <string name="share_edited_hint">The preview was edited manually; changing the options will not overwrite your edits.</string>
+    <string name="share_action_reset_preview">Restore generated text</string>
+    <string name="share_action_share">Share summary text</string>
+    <string name="share_share_note">Review the preview before sending. This app will not send anything automatically.</string>
+    <string name="share_chooser_title">Share summary</string>
+    <string name="share_loading">Reading records…</string>
+    <string name="share_load_failed">Could not read records. Please try again later.</string>
+    <string name="share_empty">No records for this period, so there is no summary to share yet.</string>
+    <string name="share_range_7">Last 7 days</string>
+    <string name="share_range_30">Last 30 days</string>
+
+    <!-- Phase 4 additions: time/length hints and inspect result notes -->
+    <string name="backup_password_min">Password must be at least %1$d characters.</string>
+    <string name="backup_datetime">%1$s %2$s</string>
+    <string name="backup_clock">%1$02d:%2$02d</string>
+    <string name="import_inspect_ok_title">Backup file passed inspection</string>
+    <string name="import_meta_encrypted_hint">The file header passed inspection. Record counts and export time are stored inside the encrypted content; enter the password to review them.</string>
+    <string name="backup_unknown">Unknown</string>
+    <string name="share_action_share_confirm">Review the preview before sending, then share</string>
+    <string name="import_file_unknown">Backup file</string>
+    <string name="backup_share_file_name">MoonTrace backup.bak</string>
+
+    <!-- Phase 4 additions: two-stage inspect (header without password -> metadata with password) -->
+    <string name="import_password_hint">Enter the password set at export time to view and verify the backup contents.</string>
+    <string name="import_action_reveal">View backup contents</string>
+    <string name="import_is_revealing">Verifying password and reading backup contents…</string>
+    <string name="import_reveal_failed_title">Could not read backup contents</string>
+
+    <!-- ==================== Home screen widget strings ==================== -->
+    <!-- data/widget/WidgetStringKeys references the keys below; phase_*, confidence_*, and dailylog_flow_* reuse existing strings. -->
+    <string name="widget_data_insufficient">Not enough data. Open the app</string>
+    <string name="widget_go_to_app">Open the app</string>
+    <string name="widget_cycle_day">Cycle day %1$d</string>
+    <string name="widget_days_until">%1$d days to go</string>
+    <string name="widget_days_passed">%1$d days past the predicted date</string>
+    <string name="widget_period_today">Predicted for today</string>
+    <string name="widget_today_logged">Logged today</string>
+    <string name="widget_today_not_logged">Not logged today</string>
+    <string name="widget_flow_prefix">Flow: %1$s</string>
+    <string name="widget_updated_at">Updated %1$s</string>
+    <string name="widget_estimate_disclaimer">Estimate only. Not for contraception or diagnosis.</string>
+
+    <!-- ==================== In-app language selection ==================== -->
+    <string name="home_language_card_title">Language</string>
+    <string name="home_language_desc">Switch between Simplified Chinese, English, Traditional Chinese, or follow your system. Changes take effect immediately.</string>
+    <string name="home_language_action">Change language</string>
+    <string name="language_settings_title">Language</string>
+    <string name="language_settings_desc">Choose the app language. Changes take effect immediately; “Follow system” uses your device language.</string>
+    <string name="language_option_system">Follow system</string>
+    <string name="language_option_zh_cn">Simplified Chinese</string>
+    <string name="language_option_en">English</string>
+    <string name="language_option_zh_tw">Traditional Chinese</string>
+    <string name="language_current">Current: %1$s</string>
+</resources>

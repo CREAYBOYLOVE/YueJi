@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  8 格小部件（4×2 图标格）配置。minWidth ~220dp（4 格）、minHeight ~110dp（2 格）。
+  与 2×2 一致：事件驱动刷新为主，updatePeriodMillis=1800000（30 分钟）作为跨天兜底。
+  设备休眠时系统可能推迟调度，因此周期刷新只保证清醒场景的时效性，不用于精确刷新；
+  取数始终本机完成，不联网。
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="220dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_medium"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/app_name" />

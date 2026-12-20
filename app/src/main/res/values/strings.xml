@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">月迹</string>
+
+    <!-- 通用动作 -->
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_delete">删除</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_record_period">记录经期</string>
+    <string name="action_view_all">查看全部</string>
+    <string name="action_select_date">选择日期</string>
+    <string name="cd_close">关闭</string>
+    <string name="label_today">今天</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_home">首页</string>
+    <string name="tab_calendar">日历</string>
+
+    <!-- 周期阶段 -->
+    <string name="phase_menstrual">经期</string>
+    <string name="phase_follicular">卵泡期</string>
+    <string name="phase_ovulation">排卵期</string>
+    <string name="phase_luteal">黄体期</string>
+
+    <!-- 置信度 -->
+    <string name="confidence_high">置信度：高</string>
+    <string name="confidence_medium">置信度：中</string>
+    <string name="confidence_low">置信度：低</string>
+    <string name="confidence_insufficient">数据不足</string>
+
+    <!-- 日期 -->
+    <string name="date_month_day">%1$d月%2$d日</string>
+    <string name="date_full">%1$d年%2$d月%3$d日</string>
+
+    <!-- 记录行通用 -->
+    <string name="record_range">%1$s 至 %2$s</string>
+    <string name="record_duration">共 %1$d 天</string>
+
+    <!-- 首页 -->
+    <string name="home_prediction_title">预计下次经期</string>
+    <string name="home_prediction_days_until">还有 %1$d 天</string>
+    <string name="home_prediction_days_passed">预计已过 %1$d 天</string>
+    <string name="home_prediction_today">就是今天</string>
+    <string name="home_cycle_day">周期第 %1$d 天</string>
+    <string name="home_insufficient_title">记录不足，暂不预测</string>
+    <string name="home_insufficient_progress">已记录 %1$d 个完整周期，至少需要 %2$d 个。</string>
+    <string name="home_insufficient_hint">相邻两次经期开始日之间算一个周期。未来的记录暂不计入。</string>
+    <string name="home_notes_title">关于这次估算</string>
+    <string name="home_disclaimer">仅为估算，不用于避孕或医学诊断。</string>
+    <string name="home_recent_title">最近记录</string>
+    <string name="home_recent_empty">还没有经期记录。</string>
+    <string name="home_records_total">共 %1$d 条记录</string>
+    <string name="home_failed">数据读取失败，请稍后重试。</string>
+    <string name="home_failed_title">暂时读不到数据</string>
+
+    <!-- 预测说明（PredictionNote 的中文映射） -->
+    <string name="note_need_more_records">记录次数还不够，暂时不给具体日期。</string>
+    <string name="note_irregular_cycle">你的周期波动较大，预测可信度已经下调。</string>
+    <string name="note_prediction_date_passed">预计的日期已经过去，可能还没记录这次的经期。</string>
+    <string name="note_default_period_length_used">还没有可用的经期长度，天数使用了默认值。</string>
+    <string name="note_estimate_only">本结果基于你已记录周期的平均值推算，不是医学判断。</string>
+
+    <!-- 日历 -->
+    <string name="calendar_month_title">%1$d年%2$d月</string>
+    <string name="calendar_prev_month">上一月</string>
+    <string name="calendar_next_month">下一月</string>
+    <string name="calendar_weekday_mon">一</string>
+    <string name="calendar_weekday_tue">二</string>
+    <string name="calendar_weekday_wed">三</string>
+    <string name="calendar_weekday_thu">四</string>
+    <string name="calendar_weekday_fri">五</string>
+    <string name="calendar_weekday_sat">六</string>
+    <string name="calendar_weekday_sun">日</string>
+    <string name="calendar_legend_title">图例</string>
+    <string name="calendar_legend_recorded">已记录经期（实心圆）</string>
+    <string name="calendar_legend_predicted">预计经期（空心圆）</string>
+    <string name="calendar_legend_fertile">易孕窗口（下方小圆点）</string>
+    <string name="calendar_legend_ovulation">预计排卵日（加粗描边）</string>
+    <string name="calendar_legend_today">今天（圆角方框 + 下划线）</string>
+    <string name="calendar_select_hint">点击日期可以查看这一天的信息。</string>
+    <string name="calendar_day_info_title">这一天的信息</string>
+    <string name="calendar_day_recorded">已记录经期</string>
+    <string name="calendar_day_predicted">预计经期</string>
+    <string name="calendar_day_fertile">易孕窗口</string>
+    <string name="calendar_day_ovulation">预计排卵日</string>
+    <string name="calendar_day_no_mark">这一天没有经期相关标记。</string>
+    <string name="calendar_record_from_day">以此为开始日记录</string>
+    <string name="calendar_failed">日历数据读取失败，请稍后重试。</string>
+    <string name="cd_today_cell">今天，%1$d 日</string>
+
+    <!-- 记录页 -->
+    <string name="records_title">记录经期</string>
+    <string name="record_form_title_new">新增经期</string>
+    <string name="record_form_title_edit">编辑经期</string>
+    <string name="record_form_hint">选择这次经期的开始与结束日期。</string>
+    <string name="record_start_date">开始日期</string>
+    <string name="record_end_date">结束日期</string>
+    <string name="record_not_selected">未选择</string>
+    <string name="record_duration_label">持续 %1$d 天</string>
+    <string name="record_error_date_required">请选择开始日期和结束日期。</string>
+    <string name="record_error_end_before_start">结束日期不能早于开始日期，请检查两个日期的先后。</string>
+    <string name="record_error_period_too_short">经期天数少于允许的下限，请检查日期是否填错。</string>
+    <string name="record_error_period_too_long">经期天数超过允许的上限，更可能是记录错误，请检查日期。</string>
+    <string name="record_error_future_date">不能记录未来的日期，请选择今天或更早的日期。</string>
+    <string name="record_error_overlaps_existing">这段时间与已有记录重叠，请调整日期，或先删除与之重叠的那条记录。</string>
+    <string name="record_error_missing_record">这条记录不存在或已被删除，请取消编辑后重新记录。</string>
+    <string name="record_error_save_failed">保存没有成功，请再试一次。</string>
+    <string name="record_is_saving">保存中…</string>
+    <string name="record_list_title">全部记录</string>
+    <string name="record_list_empty">还没有任何记录。</string>
+    <string name="record_delete_title">删除这条记录？</string>
+    <string name="record_delete_message">将删除 %1$s 的记录，删除后无法恢复。</string>
+    <string name="record_failed">数据读取失败，请稍后重试。</string>
+
+    <!-- 本地存储状态 -->
+    <string name="storage_loading_title">正在准备本地数据</string>
+    <string name="storage_loading_body">首次启动需要初始化加密存储，请稍候。</string>
+    <string name="storage_unavailable_title">数据暂时无法打开</string>
+    <string name="storage_unavailable_body">本地加密密钥不可用，数据无法解密。本应用不会自动清空数据。</string>
+    <string name="storage_hint_keystore">系统密钥库可能已失效（例如更换设备或系统安全策略变更）。请确认锁屏密码、指纹或图案仍可正常使用，然后重新打开应用。</string>
+    <string name="storage_hint_unwrap">数据库文件仍然存在，但当前密钥无法解开，重新打开应用也不会恢复。请不要卸载应用，以免数据被系统彻底清除。</string>
+    <string name="storage_hint_open">数据库文件可能已损坏。请不要卸载应用，以免文件被系统清除；如果问题持续，请联系支持人员。</string>
+    <string name="storage_failure_keystore">系统密钥库不可用，可能已被系统吊销。</string>
+    <string name="storage_failure_unwrap">已有数据库无法用当前密钥解开。</string>
+    <string name="storage_failure_open">数据库文件无法打开，可能已损坏。</string>
+
+    <!-- ==================== 阶段 2 新增 ==================== -->
+
+    <!-- 底部导航（新增第三个 tab） -->
+    <string name="tab_trends">趋势</string>
+
+    <!-- 通用动作 -->
+    <string name="action_retry">重试</string>
+    <string name="action_record_today">记录今天</string>
+    <string name="action_record_this_day">记录这一天</string>
+    <string name="action_edit_today_log">修改今天的记录</string>
+    <string name="action_edit_this_day_log">修改这一天的记录</string>
+    <string name="action_open_care_tips">查看注意事项</string>
+    <string name="cd_back">返回</string>
+
+    <!-- 每日记录：标题与四个字段 -->
+    <string name="dailylog_title">每日记录</string>
+    <string name="dailylog_change_date_cd">修改日期</string>
+    <string name="dailylog_option_unset">未记录</string>
+    <string name="dailylog_section_flow">经期流量</string>
+    <string name="dailylog_section_pain">疼痛程度</string>
+    <string name="dailylog_section_mood">情绪</string>
+    <string name="dailylog_section_sleep">睡眠时长</string>
+    <string name="dailylog_section_note">备注</string>
+    <string name="dailylog_flow_spotting">点滴</string>
+    <string name="dailylog_flow_light">少量</string>
+    <string name="dailylog_flow_medium">中等</string>
+    <string name="dailylog_flow_heavy">大量</string>
+    <string name="dailylog_pain_none">无</string>
+    <string name="dailylog_pain_mild">轻微</string>
+    <string name="dailylog_pain_moderate">明显</string>
+    <string name="dailylog_pain_severe">严重</string>
+    <string name="dailylog_mood_calm">平静</string>
+    <string name="dailylog_mood_happy">愉快</string>
+    <string name="dailylog_mood_irritable">烦躁</string>
+    <string name="dailylog_mood_anxious">焦虑</string>
+    <string name="dailylog_mood_low">低落</string>
+
+    <!-- 每日记录：睡眠 -->
+    <string name="dailylog_sleep_hours">小时</string>
+    <string name="dailylog_sleep_minutes">分钟</string>
+    <string name="dailylog_sleep_hint">填 0 到 24 小时之间；两项都留空表示未记录。</string>
+    <string name="dailylog_sleep_value_both">%1$d 小时 %2$d 分</string>
+    <string name="dailylog_sleep_value_hours">%1$d 小时</string>
+    <string name="dailylog_sleep_value_minutes">%1$d 分钟</string>
+
+    <!-- 每日记录：备注 -->
+    <string name="dailylog_note_hint">可选，写几句身体感受。</string>
+    <string name="dailylog_note_counter">%1$d/%2$d</string>
+    <string name="dailylog_note_over_limit">备注已超过字数上限，保存会被拒绝。</string>
+
+    <!-- 每日记录：状态、动作、删除确认 -->
+    <string name="dailylog_new_hint">这一天还没有记录，填好后点保存。</string>
+    <string name="dailylog_saved_hint">这一天的记录已保存在本机。</string>
+    <string name="dailylog_saved_message">已保存这一天的记录</string>
+    <string name="dailylog_is_saving">保存中…</string>
+    <string name="dailylog_is_deleting">删除中…</string>
+    <string name="dailylog_delete_title">删除这一天的记录？</string>
+    <string name="dailylog_delete_message">将删除 %1$s 的每日记录，删除后无法恢复。</string>
+
+    <!-- 每日记录：校验与失败（每条错误各自独立成句） -->
+    <string name="dailylog_error_load_failed">这一天的记录读取失败，请重试。</string>
+    <string name="dailylog_error_future_date">这一天还没到，不能记录未来的日期。</string>
+    <string name="dailylog_error_note_too_long">备注字数超过上限，请删掉多余的部分。</string>
+    <string name="dailylog_error_sleep_out_of_range">睡眠时长需要落在 0 到 24 小时之间，请检查填写的数字。</string>
+    <string name="dailylog_error_empty_entry">四个项目都是空的，请至少填写一项。</string>
+    <string name="dailylog_error_save_failed">保存没有成功，请再试一次。</string>
+    <string name="dailylog_error_delete_failed">删除没有成功，请再试一次。</string>
+
+    <!-- 每日记录：摘要行（首页 / 日历共用） -->
+    <string name="dailylog_summary_flow">流量：%1$s</string>
+    <string name="dailylog_summary_pain">疼痛：%1$s</string>
+    <string name="dailylog_summary_mood">情绪：%1$s</string>
+    <string name="dailylog_summary_sleep">睡眠：%1$s</string>
+    <string name="dailylog_summary_note">备注：%1$s</string>
+
+    <!-- 首页（增量插入） -->
+    <string name="home_today_title">今天</string>
+    <string name="home_today_empty">今天还没有记录。</string>
+    <string name="home_today_empty_hint">记下流量、情绪或睡眠，之后可以在趋势里看到变化。</string>
+    <string name="home_care_tips_title">本期注意事项</string>
+    <string name="home_care_tips_desc">按当前周期阶段整理的日常提醒，仅供参考。</string>
+    <string name="home_care_tips_no_phase">记录还不够，暂时无法判断当前阶段。</string>
+
+    <!-- 日历（增量插入） -->
+    <string name="calendar_day_log_title">每日记录</string>
+    <string name="calendar_day_log_empty">这一天还没有记录。</string>
+
+    <!-- 趋势 -->
+    <string name="trends_title">趋势</string>
+    <string name="trends_range_label">统计范围</string>
+    <string name="trends_range_7">近 7 天</string>
+    <string name="trends_range_30">近 30 天</string>
+    <string name="trends_range_span">%1$s 至 %2$s</string>
+    <string name="trends_logged_days">%1$d / %2$d 天有记录</string>
+    <string name="trends_logged_days_hint">记录天数越多，分布越接近你的真实情况。</string>
+    <string name="trends_section_flow">流量分布</string>
+    <string name="trends_section_pain">疼痛分布</string>
+    <string name="trends_section_mood">情绪分布</string>
+    <string name="trends_section_sleep">平均睡眠</string>
+    <string name="trends_count_days">%1$d 天</string>
+    <string name="trends_group_none">这段时间没有人填过这一项。</string>
+    <string name="trends_sleep_none">暂无睡眠数据</string>
+    <string name="trends_sleep_samples">基于 %1$d 天的睡眠记录</string>
+    <string name="trends_empty_title">这段时间还没有记录</string>
+    <string name="trends_empty_body">先记几天，这里就会显示流量、疼痛、情绪和睡眠的分布。</string>
+    <string name="trends_empty_action">记录今天</string>
+    <string name="trends_failed">趋势数据读取失败，请稍后重试。</string>
+    <string name="trends_disclaimer">以上只是你记录内容的汇总，不构成医学判断。</string>
+
+    <!-- 注意事项 -->
+    <string name="caretips_title">注意事项</string>
+    <string name="caretips_phase_title">当前阶段</string>
+    <string name="caretips_version">内容版本：%1$s</string>
+    <string name="caretips_version_unknown">未知</string>
+    <string name="caretips_section_empty">这一阶段暂时没有可展示的条目。</string>
+    <string name="caretips_disclaimer_title">免责声明</string>
+    <string name="caretips_loading">正在读取注意事项</string>
+    <string name="caretips_no_phase">记录还不够，暂时无法判断当前阶段。以下是各阶段的通用内容。</string>
+    <string name="caretips_fallback_title">暂时显示内置通用提示</string>
+    <string name="caretips_fallback_asset_missing">内置的注意事项内容没有随应用一起打包。</string>
+    <string name="caretips_fallback_malformed_json">内置的注意事项内容格式不正确，无法解析。</string>
+    <string name="caretips_fallback_empty_content">内置的注意事项内容是空的。</string>
+    <string name="caretips_builtin_1">这段时间可以留意自己的睡眠与情绪变化，记录本身比结论更有用。</string>
+    <string name="caretips_builtin_2">如果出现明显不适，请咨询专业医生；本应用不提供任何诊断。</string>
+    <string name="caretips_builtin_3">这里的内容只是日常提醒，不能替代医学意见。</string>
+
+    <!-- ==================== 阶段 3 新增：经期提醒 ==================== -->
+
+    <!-- 通知（数据层的通知渠道 / 通知内容引用这些 id，文案由界面侧补齐） -->
+    <string name="notif_channel_name">经期提醒</string>
+    <string name="notif_channel_desc">在预计经期开始前提醒你，可随时在应用里关掉。</string>
+    <string name="notif_title">经期提醒</string>
+    <!-- %1$s = 「M月d日」（周期开始日）。正文只陈述预计日期，不含流量/情绪等细节。 -->
+    <string name="notif_body">预计 %1$s 开始，打开查看。</string>
+
+    <!-- 提醒设置页：标题与首页入口 -->
+    <string name="reminder_settings_title">经期提醒</string>
+    <string name="reminder_home_card_title">提醒</string>
+    <string name="reminder_home_desc">按你设置的时间提醒预计经期开始。</string>
+    <string name="reminder_home_action">设置提醒</string>
+
+    <!-- 提醒设置页：开关 -->
+    <string name="reminder_switch_label">经期提醒</string>
+    <string name="reminder_switch_desc">开启后会在预计经期开始前提醒你。</string>
+
+    <!-- 提醒设置页：提前天数 -->
+    <string name="reminder_advance_title">提前天数</string>
+    <string name="reminder_advance_value_today">当天提醒</string>
+    <string name="reminder_advance_value">提前 %1$d 天</string>
+    <string name="reminder_advance_chip_today">当天</string>
+    <string name="reminder_advance_chip">%1$d 天</string>
+    <string name="reminder_advance_hint">可选 %1$d 到 %2$d 天；0 天表示当天提醒。</string>
+
+    <!-- 提醒设置页：提醒时间 -->
+    <string name="reminder_time_title">提醒时间</string>
+    <string name="reminder_time_value">%1$02d:%2$02d</string>
+    <string name="reminder_time_change">修改时间</string>
+    <string name="reminder_time_dialog_title">选择提醒时间</string>
+    <string name="reminder_datetime">%1$s %2$s</string>
+
+    <!-- 提醒设置页：当前状态（七种状态各自独立成句，不可合并） -->
+    <string name="reminder_status_title">当前状态</string>
+    <string name="reminder_status_scheduled">已开启</string>
+    <string name="reminder_status_next">下次提醒：%1$s</string>
+    <string name="reminder_status_period_start">预计经期：%1$s</string>
+    <!-- 闹钟是非精确的（窗口 15 分钟），不承诺「整点必达」。 -->
+    <string name="reminder_status_scheduled_hint">系统可能在这个时间前后十几分钟内送达。</string>
+    <string name="reminder_status_unconfigured">尚未设置提醒</string>
+    <string name="reminder_status_unconfigured_desc">打开上面的开关并保存，之后就会按设置提醒。</string>
+    <string name="reminder_status_disabled">已关闭</string>
+    <string name="reminder_status_disabled_desc">开启并保存后，会在预计经期开始前提醒你。</string>
+    <string name="reminder_status_prediction_unavailable">预测数据不足，暂不提醒</string>
+    <string name="reminder_status_prediction_unavailable_desc">至少记录 %1$d 个完整周期后才会提醒。</string>
+    <string name="reminder_status_already_passed">本期提醒时间已过</string>
+    <string name="reminder_status_already_passed_desc">下次预测更新后会自动重排。</string>
+    <string name="reminder_status_permission_missing">通知权限未授予</string>
+    <string name="reminder_status_permission_missing_desc">系统当前不允许本应用发送通知，提醒无法显示。可以在系统设置里打开通知权限。</string>
+    <string name="reminder_status_failed">提醒计划失败</string>
+    <string name="reminder_failure_alarm_rejected">系统拒绝了这次提醒的定时请求。</string>
+    <string name="reminder_failure_schedule_exception">安排提醒时出错，可能被系统的后台限制拦下了。</string>
+    <string name="reminder_failure_notification_post_failed">提醒发出时没有成功显示通知。</string>
+
+    <!-- 提醒设置页：动作与提示 -->
+    <string name="reminder_action_enable_permission">去开启</string>
+    <string name="reminder_action_open_settings">去系统设置</string>
+    <string name="reminder_action_open_settings_short">系统设置</string>
+    <string name="reminder_is_saving">保存中…</string>
+    <string name="reminder_is_rescheduling">正在重排…</string>
+    <string name="reminder_unsaved_changes">有未保存的修改。</string>
+    <string name="reminder_saved_message">提醒设置已保存</string>
+    <string name="reminder_save_failed">保存没有成功，请再试一次。</string>
+    <string name="reminder_error_advance_days">提前天数不在允许范围内，请重新选择。</string>
+    <string name="reminder_error_time">提醒时间不合法，请重新选择。</string>
+    <string name="reminder_load_failed">提醒设置读取失败，请重试。</string>
+    <string name="reminder_load_failed_title">暂时读不到提醒设置</string>
+    <string name="reminder_hint_settings_unavailable">系统没有提供通知设置页，请到系统设置里手动打开通知。</string>
+
+    <!-- 首页提醒入口：一句话状态摘要 -->
+    <string name="reminder_summary_scheduled">已开启 · %1$s</string>
+    <string name="reminder_summary_unconfigured">未设置</string>
+    <string name="reminder_summary_disabled">已关闭</string>
+    <string name="reminder_summary_permission_missing">通知权限未授予</string>
+    <string name="reminder_summary_prediction_unavailable">预测不足，暂不提醒</string>
+    <string name="reminder_summary_already_passed">本期已过期，待重排</string>
+    <string name="reminder_summary_failed">提醒计划失败</string>
+
+    <!-- ==================== 阶段 4 新增：本地备份 / 导入 / 脱敏分享 ==================== -->
+
+    <!-- 首页入口 + Hub 分段控件 -->
+    <string name="home_backup_card_title">本地备份与分享</string>
+    <string name="home_backup_desc">仅在本机，不联网。可导出加密备份文件、导入备份、生成可编辑的分享摘要。</string>
+    <string name="home_backup_action">打开备份与分享</string>
+    <string name="backup_hub_title">本地备份与分享</string>
+    <string name="backup_tab_export">导出</string>
+    <string name="backup_tab_import">导入</string>
+    <string name="backup_tab_share">分享摘要</string>
+
+    <!-- 导出 -->
+    <string name="backup_export_title">导出备份</string>
+    <string name="backup_export_desc">把本机数据导出成一个加密文件，保存在本机，不会上传。</string>
+    <string name="backup_password_label">设置密码</string>
+    <string name="backup_password_confirm_label">确认密码</string>
+    <string name="backup_password_hint">请牢记密码，忘记后无法用该文件导入。</string>
+    <string name="backup_action_export">导出备份</string>
+    <string name="backup_is_exporting">正在导出…</string>
+    <string name="backup_export_success_title">备份已生成</string>
+    <string name="backup_export_file_name">文件名：%1$s</string>
+    <string name="backup_export_file_size">大小：%1$s</string>
+    <string name="backup_export_file_time">生成时间：%1$s</string>
+    <string name="backup_export_size_bytes">%1$d 字节</string>
+    <string name="backup_export_size_kb">%1$d KB</string>
+    <string name="backup_export_size_mb">%1$d MB</string>
+    <string name="backup_action_share_file">分享备份文件</string>
+    <string name="backup_share_chooser_title">分享备份文件</string>
+    <string name="backup_share_file_note">只分享文件本身，密码请通过其他安全方式告知对方。</string>
+    <string name="backup_password_mismatch">两次输入的密码不一致。</string>
+    <string name="backup_export_failed_title">导出失败</string>
+
+    <!-- BackupError：九种逐一独立成句 -->
+    <string name="backup_error_empty_password">密码不能为空，请输入密码。</string>
+    <string name="backup_error_password_too_short">密码太短，请增加长度后重试。</string>
+    <string name="backup_error_file_too_large">文件太大，超过允许的大小。</string>
+    <string name="backup_error_invalid_format">文件格式不正确，不是本应用生成的备份文件。</string>
+    <string name="backup_error_unsupported_version">备份文件版本不受支持，请更新应用后再试。</string>
+    <string name="backup_error_wrong_password">密码错误或文件已损坏。</string>
+    <string name="backup_error_corrupted_file">备份文件已损坏，无法读取。</string>
+    <string name="backup_error_io_error">读写文件失败，请检查存储空间后重试。</string>
+    <string name="backup_error_cancelled">操作已取消。</string>
+
+    <!-- 导入 -->
+    <string name="import_title">导入备份</string>
+    <string name="import_desc">选择本机上的备份文件，核对内容后决定合并或替换。</string>
+    <string name="import_action_pick">选择备份文件</string>
+    <string name="import_is_copying">正在读取文件…</string>
+    <string name="import_is_inspecting">正在检查备份…</string>
+    <string name="import_meta_title">备份内容</string>
+    <string name="import_meta_schema">数据版本：%1$d</string>
+    <string name="import_meta_exported_at">导出时间：%1$s</string>
+    <string name="import_meta_cycles">经期记录：%1$d 条</string>
+    <string name="import_meta_daily">每日记录：%1$d 条</string>
+    <string name="import_meta_reminders">提醒设置：%1$d 条</string>
+    <string name="import_inspect_failed_title">无法读取这个备份文件</string>
+    <string name="import_file_name">文件：%1$s</string>
+    <string name="import_file_size">大小：%1$s</string>
+    <string name="import_strategy_title">导入方式</string>
+    <string name="import_strategy_required">请先选择导入方式，再开始导入。</string>
+    <string name="import_strategy_merge">合并（保留现有数据，只补充新内容）</string>
+    <string name="import_strategy_replace">替换（先删除现有全部记录）</string>
+    <string name="import_replace_warning_title">替换会删除本机全部数据</string>
+    <string name="import_replace_warning_body">将删除本机的全部经期记录、每日记录和提醒设置，且不可撤销。</string>
+    <string name="import_replace_confirm">确认替换</string>
+    <string name="import_password_label">备份密码</string>
+    <string name="import_action_start">开始导入</string>
+    <string name="import_is_importing">正在导入…</string>
+    <string name="import_action_cancel">取消</string>
+    <string name="import_success_title">导入完成</string>
+    <string name="import_stats_cycles">新增经期记录 %1$d 条</string>
+    <string name="import_stats_daily">新增每日记录 %1$d 条</string>
+    <string name="import_stats_reminders">新增提醒设置 %1$d 条</string>
+    <string name="import_stats_skipped">跳过重复 %1$d 条</string>
+    <string name="import_stats_replaced">已按「替换」方式导入，原有数据已清除。</string>
+    <string name="import_cancelled">已取消，未改动任何数据</string>
+    <string name="import_failed_title">导入失败</string>
+    <string name="import_failed_body">未成功导入，本机数据未被改动。请检查原因后重试。</string>
+    <string name="import_action_pick_again">重新选择文件</string>
+
+    <!-- 分享摘要 -->
+    <string name="share_title">分享摘要</string>
+    <string name="share_desc">从真实记录生成一段摘要，发送前可编辑。默认不含备注、疼痛、情绪与睡眠。</string>
+    <string name="share_range_title">统计范围</string>
+    <string name="share_range_all">全部记录</string>
+    <string name="share_options_title">包含内容（默认全部不包含）</string>
+    <string name="share_option_note">包含备注</string>
+    <string name="share_option_pain">包含疼痛</string>
+    <string name="share_option_mood">包含情绪</string>
+    <string name="share_option_sleep">包含睡眠</string>
+    <string name="share_preview_label">发送前可编辑</string>
+    <string name="share_edited_hint">预览已手动修改，勾选选项不会覆盖你的修改。</string>
+    <string name="share_action_reset_preview">恢复自动生成</string>
+    <string name="share_action_share">分享摘要文本</string>
+    <string name="share_share_note">发送前请确认预览内容，本应用不会自动发送。</string>
+    <string name="share_chooser_title">分享摘要</string>
+    <string name="share_loading">正在读取记录…</string>
+    <string name="share_load_failed">记录读取失败，请稍后重试。</string>
+    <string name="share_empty">这段时间还没有记录，暂时没有可分享的摘要。</string>
+    <string name="share_range_7">近 7 天</string>
+    <string name="share_range_30">近 30 天</string>
+
+    <!-- 阶段 4 补充：时间/长度提示与 inspect 结果说明 -->
+    <string name="backup_password_min">密码至少 %1$d 位。</string>
+    <string name="backup_datetime">%1$s %2$s</string>
+    <string name="backup_clock">%1$02d:%2$02d</string>
+    <string name="import_inspect_ok_title">备份文件检查通过</string>
+    <string name="import_meta_encrypted_hint">文件头检查通过。条数与导出时间保存在加密内容里，输入密码后即可查看核对。</string>
+    <string name="backup_unknown">未知</string>
+    <string name="share_action_share_confirm">发送前请确认预览内容，再分享</string>
+    <string name="import_file_unknown">备份文件</string>
+    <string name="backup_share_file_name">月迹备份.bak</string>
+
+    <!-- 阶段 4 补充：两阶段 inspect（无密码查头 → 带密码读元数据）-->
+    <string name="import_password_hint">输入导出时设置的密码，用于查看并核对备份内容。</string>
+    <string name="import_action_reveal">查看备份内容</string>
+    <string name="import_is_revealing">正在核对密码并读取备份内容…</string>
+    <string name="import_reveal_failed_title">无法读取备份内容</string>
+
+    <!-- ==================== 桌面小部件专用文案 ==================== -->
+    <!-- data/widget/WidgetStringKeys 引用下列 key；values-en / values-zh-rTW 由语言成员同步。 -->
+    <!-- 阶段名(phase_*)、置信度(confidence_*)、流量值(dailylog_flow_*)复用既有三语资源，不在此重复。 -->
+    <string name="widget_data_insufficient">数据不足，去应用查看</string>
+    <string name="widget_go_to_app">去应用查看</string>
+    <string name="widget_cycle_day">周期第 %1$d 天</string>
+    <string name="widget_days_until">还有 %1$d 天</string>
+    <string name="widget_days_passed">预计已过 %1$d 天</string>
+    <string name="widget_period_today">预计就是今天</string>
+    <string name="widget_today_logged">今日已记录</string>
+    <string name="widget_today_not_logged">今日未记录</string>
+    <string name="widget_flow_prefix">流量：%1$s</string>
+    <string name="widget_updated_at">更新于 %1$s</string>
+    <string name="widget_estimate_disclaimer">估算，不用于避孕或诊断</string>
+
+    <!-- ==================== 应用内语言切换 ==================== -->
+    <string name="home_language_card_title">语言</string>
+    <string name="home_language_desc">可在应用内切换简体中文、English、繁體中文或跟随系统，切换后立即生效。</string>
+    <string name="home_language_action">切换语言</string>
+    <string name="language_settings_title">语言</string>
+    <string name="language_settings_desc">选择界面语言。修改后立即生效；“跟随系统”会使用系统当前语言。</string>
+    <string name="language_option_system">跟随系统</string>
+    <string name="language_option_zh_cn">简体中文</string>
+    <string name="language_option_en">English</string>
+    <string name="language_option_zh_tw">繁體中文</string>
+    <string name="language_current">当前：%1$s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  4 格小部件（2×2 图标格）配置。
+  minWidth/minHeight 用典型 2×2 尺寸 ~110dp×110dp；实际占格由桌面按 cell 尺寸四舍五入。
+  updatePeriodMillis=1800000（Android 允许的最小值 30 分钟）：事件驱动刷新
+  （记录保存、每日记录、导入、应用启动、系统广播）仍是主路径，但事件可能在 device
+  休眠/进程被杀时错过；周期刷新作为跨天兜底，保证用户清醒时最多 30 分钟落后一次。
+  系统为省电会推迟或跳过休眠期的调度，所以不指望它做精确到分钟的刷新。
+  本应用仍不联网，周期内取数全部来自本机数据库。
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_small"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/app_name" />

@@ -1,0 +1,28 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+.kotlin/
+
+# 会话记忆与项目数据（不入版本库）
+.workbuddy/
+
+# 构建产物与发布产物
+app/build/
+app/release/
+*.apk
+*.aab
+
+# 签名密钥（严禁入库；正式 keystore 在受控环境生成并单独保管）
+keystores/
+*.jks
+*.keystore
+
+# 注意：app/src/main/schemas/ 与 gradle/wrapper/gradle-wrapper.jar 属于源码/构建基础设施，
+# 必须入库，不在上述排除项之列。

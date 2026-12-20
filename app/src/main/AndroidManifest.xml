@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      隐私约束：本应用仅本地存储，不声明任何网络权限、
+      不使用账号/广告/统计 SDK。
+    -->
+
+    <!--
+      提醒相关权限（仅此两条，不得增加）：
+      POST_NOTIFICATIONS      Android 13+ 发送通知的运行时权限。没有它 notify() 会被静默丢弃。
+      RECEIVE_BOOT_COMPLETED  接收开机广播，用于重建被系统清空的闹钟。
+
+      明确不声明：
+      - INTERNET：本应用不联网；
+      - 任何与「精确闹钟」相关的权限：只使用非精确闹钟（setWindow），
+        精确闹钟属于系统调度特权，与「不索取额外权限」的约束冲突。
+    -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:name=".CycleApp"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.XifeiCycle">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.XifeiCycle"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          本地备份文件的临时分享授权。只授权 cacheDir/shared/ 一个子目录（见 res/xml/file_paths.xml），
+          exported=false + grantUriPermissions=true：只有本应用主动授予 URI 的那一瞬间可读，
+          不开放 external-path / root-path，也不会因为 FileProvider 而获得任何网络权限。
+          备份文件写在 cacheDir/backups/，只有进入分享流程时才复制到 cacheDir/shared/。
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!--
+          经期提醒闹钟的接收器。由本应用自己的 PendingIntent 触发，因此 exported=false：
+          export 出去只会让任意应用都能伪造一次「提醒」（无谓的读库与通知）。
+        -->
+        <receiver
+            android:name=".data.reminder.ReminderReceiver"
+            android:exported="false" />
+
+        <!--
+          系统状态变化后重建提醒计划。四个 action 的共同点是「已注册闹钟的触发时刻不再可信」：
+          BOOT_COMPLETED 闹钟不会跨重启存活；TIME_SET 墙钟变了；TIMEZONE_CHANGED
+          同一日期的 9 点对应另一个绝对时刻；MY_PACKAGE_REPLACED 升级会清掉闹钟。
+          这些是系统广播，exported=false 仍然收得到（系统不属于「其它应用」）。
+        -->
+        <receiver
+            android:name=".data.reminder.ReminderRescheduleReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+          桌面小部件。exported=false：APPWIDGET_UPDATE 是系统广播，系统不属于「其它应用」，
+          exported=false 仍能收到（与上面的提醒接收器同理），同时杜绝第三方伪造刷新。
+          两款尺寸各一个 receiver，各自 meta-data 指向自己的 appwidget-provider 配置。
+          数据全部本机读取（复用 CycleApp 的依赖容器），不联网、不声明任何额外权限。
+        -->
+        <receiver
+            android:name=".data.widget.PeriodWidgetReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_small_info" />
+        </receiver>
+
+        <receiver
+            android:name=".data.widget.PeriodWidgetMediumReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_medium_info" />
+        </receiver>
+    </application>
+
+</manifest>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 强调色：品牌玫红，深浅底上都保持足够对比度。 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#FFCE1635" />
+</selector>
